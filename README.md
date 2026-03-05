@@ -1,4 +1,14 @@
-## Hi there 👋
+## Horse Arms Games
+- [horsearms.com](https://horsearms.com/)
+
+## Blogging
+- [causality.blog](https://causality.blog/)
+
+## Social
+- [@causality.blog](https://bsky.app/profile/causality.blog)
+- [@joshsegall.bsky.social](https://bsky.app/profile/joshsegall.bsky.social)
+- https://mastadon.gamedev.place/@joshsegall
+- [Discord](https://discord.com/users/846079152917708821)
 
 <!--
 **joshsegall/joshsegall** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
